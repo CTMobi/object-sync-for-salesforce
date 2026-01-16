@@ -41,7 +41,7 @@
     "gulp-wp-pot": "^2.5.0",
     "stylelint": "^13.13.1",
     "postcss": "^8.4.38",
-    "npm-check-updates": "^16.14.20",
+    "npm-check-updates": "^19.3.1",
     "sass": "^1.77.6",
     "stylelint-config-wordpress": "^17.0.0"
   },
